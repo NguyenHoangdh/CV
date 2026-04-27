@@ -1,0 +1,204 @@
+\documentclass[11pt, a4paper]{article}
+
+% =============================================
+% PACKAGES
+% =============================================
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese,english]{babel}
+\usepackage[top=1.2cm, bottom=1.2cm, left=1.5cm, right=1.5cm]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{parskip}
+\usepackage{multicol}
+\usepackage{tcolorbox}
+\usepackage{setspace}
+
+\tcbuselibrary{skins}
+
+% =============================================
+% COLORS
+% =============================================
+\definecolor{primaryblue}{RGB}{41, 98, 255}
+\definecolor{darkblue}{RGB}{26, 35, 126}
+\definecolor{lightblue}{RGB}{235, 245, 255}
+\definecolor{darkgray}{RGB}{40, 40, 40}
+\definecolor{medgray}{RGB}{90, 90, 90}
+\definecolor{lightgray}{RGB}{245, 245, 245}
+\definecolor{accentgreen}{RGB}{27, 94, 32}
+\definecolor{rulegray}{RGB}{200,200,200}
+
+% =============================================
+% HYPERREF
+% =============================================
+\hypersetup{
+  colorlinks=true,
+  linkcolor=primaryblue,
+  urlcolor=primaryblue,
+}
+
+% =============================================
+% NO PAGE NUMBER
+% =============================================
+\pagestyle{empty}
+\setlength{\parskip}{0pt}
+
+% =============================================
+% SECTION STYLE
+% =============================================
+\titleformat{\section}
+  {\large\bfseries\color{darkblue}}
+  {}{0em}{}
+  [\vspace{-4pt}\textcolor{primaryblue}{\rule{\linewidth}{1.5pt}}\vspace{2pt}]
+
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+
+% =============================================
+% CUSTOM COMMANDS
+% =============================================
+\newcommand{\cvitem}[2]{%
+  \noindent\textbf{\color{darkgray}#1} \hfill \textcolor{medgray}{\small #2}\\
+}
+
+\newcommand{\cvsubitem}[2]{%
+  \noindent{\color{medgray}\small\textit{#1}} \hfill \textcolor{medgray}{\small #2}\\
+}
+
+\newcommand{\skillbadge}[1]{%
+  \tcbox[on line, colback=lightblue, colframe=primaryblue,
+         boxrule=0.5pt, arc=3pt,
+         left=3pt, right=3pt, top=1pt, bottom=1pt,
+         fontupper=\small\color{darkblue}]{#1}%
+}
+
+\begin{document}
+
+% =============================================
+% HEADER
+% =============================================
+\begin{tcolorbox}[
+  colback=darkblue,
+  colframe=darkblue,
+  arc=6pt,
+  left=12pt, right=12pt, top=10pt, bottom=10pt
+]
+  \begin{center}
+    {\Huge\bfseries\color{white} Nguyễn Văn Hoàng}\\[4pt]
+    {\large\color{lightblue} Aspiring Backend Developer $\cdot$ Java Spring Enthusiast}\\[8pt]
+
+    \color{white}
+    \small
+    \faEnvelope\ \href{mailto:hoang.nguyen@student.hcmue.edu.vn}{hoang.nguyen@student.hcmue.edu.vn}
+    \quad\faGithub\ \href{https://github.com/NguyenHoangdh}{github.com/NguyenHoangdh}
+    \quad\faLinkedin\ \href{https://linkedin.com/in/nguyenvanhoang-dev}{linkedin.com/in/nguyenvanhoang-dev}
+    \quad\faMapMarker*\ Thành phố Hồ Chí Minh, Việt Nam
+  \end{center}
+\end{tcolorbox}
+
+\vspace{8pt}
+
+% =============================================
+% CAREER OBJECTIVE
+% =============================================
+\section{Career Objective}
+
+Final-year Computer Science student at HCMC University of Education, passionate about
+backend development with Java Spring Framework. I enjoy building scalable REST APIs,
+exploring distributed systems, and learning DevOps practices. Seeking an internship or
+fresher Backend Developer role where I can contribute, grow, and apply my technical skills
+in a real-world environment.
+
+\vspace{4pt}
+
+% =============================================
+% EDUCATION
+% =============================================
+\section{Education}
+
+\cvitem{Đại học Sư phạm Thành phố Hồ Chí Minh (HCMUE)}{2023 -- Hiện tại}
+\cvsubitem{Cử nhân Công nghệ Thông tin $\cdot$ MSSV: 49.01.104.047}{}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=2pt]
+  \item Định hướng chuyên sâu: Công nghệ Phần mềm -- Backend Java Spring
+  \item Các môn nổi bật: Lập trình Hướng đối tượng, Cơ sở dữ liệu, Cấu trúc dữ liệu và giải thuật, Mạng máy tính, Công nghệ Web, Công nghệ NET
+\end{itemize}
+
+\vspace{4pt}
+
+% =============================================
+% TECHNICAL SKILLS
+% =============================================
+\section{Technical Skills}
+
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+  \textbf{\color{darkblue}Languages}   & Java, C/C++, SQL, Bash, HTML/CSS, Javascript \\[3pt]
+  \textbf{\color{darkblue}Frameworks}  & Spring Boot, Spring Security, Spring Data JPA, Hibernate \\[3pt]
+  \textbf{\color{darkblue}Databases}   & PostgreSQL, MySQL, Redis \\[3pt]
+  \textbf{\color{darkblue}DevOps}      & Docker, Kubernetes (basic), GitHub Actions, CI/CD \\[3pt]
+  \textbf{\color{darkblue}Tools}       & Git, GitHub, Postman, IntelliJ IDEA, VS Code, Linux/Ubuntu \\[3pt]
+  \textbf{\color{darkblue}Others}      & REST API Design, JWT Authentication, \LaTeX, Agile/Scrum \\
+\end{tabularx}
+
+\vspace{4pt}
+
+% =============================================
+% PROJECTS
+% =============================================
+\section{Projects}
+
+\cvitem{Identity Service}{Spring Boot $\cdot$ Spring Security $\cdot$ JWT $\cdot$ PostgreSQL}
+\cvsubitem{\href{https://github.com/NguyenHoangdh/identity-service}{github.com/NguyenHoangdh/identity-service}}{}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=2pt]
+  \item Hệ thống xác thực và phân quyền người dùng với JWT Bearer Token
+  \item Triển khai đăng ký, đăng nhập, refresh token, role-based access control
+  \item REST API có thể test đầy đủ qua Postman (collection đính kèm trong repo)
+  \item Containerize bằng Docker, tích hợp PostgreSQL qua Spring Data JPA
+\end{itemize}
+
+\vspace{4pt}
+
+\cvitem{Banking System}{Spring Boot $\cdot$ Spring Security $\cdot$ MySQL $\cdot$ REST API}
+\cvsubitem{\href{https://github.com/NguyenHoangdh/banking}{github.com/NguyenHoangdh/banking}}{}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=2pt]
+  \item Hệ thống quản lý ngân hàng cơ bản: tạo tài khoản, nạp/rút/chuyển tiền
+  \item Xử lý transaction với Spring \texttt{@Transactional}, đảm bảo tính toàn vẹn dữ liệu
+  \item Bảo mật API với Spring Security + JWT, kiểm soát quyền theo vai trò
+  \item API endpoint kiểm thử hoàn toàn qua Postman
+\end{itemize}
+
+\vspace{4pt}
+
+% =============================================
+% CERTIFICATIONS
+% =============================================
+\section{Certifications \& Courses}
+
+\begin{itemize}[leftmargin=1.2em, itemsep=3pt, topsep=2pt]
+  \item \textbf{Spring Boot 3 \& Spring Framework 6} -- Udemy \hfill \textcolor{medgray}{\small 2025}
+  \item \textbf{Java Backend with Spring Security \& JWT} -- Udemy \hfill \textcolor{medgray}{\small 2025}
+  \item \textbf{Google IT Support Certificate} -- Coursera / Google \hfill \textcolor{medgray}{\small 2024}
+  \item \textbf{Introduction to Git and GitHub} -- Coursera / Google \hfill \textcolor{medgray}{\small 2024}
+  \item \textbf{Git \& GitHub for Beginners} -- freeCodeCamp \hfill \textcolor{medgray}{\small 2024}
+  \item \textbf{DevOps for Freshers} -- DevOpsEdu.vn \hfill \textcolor{medgray}{\small Tháng 3/2026}
+  \item \textbf{Kubernetes thực tế} -- DevOpsEdu.vn \hfill \textcolor{medgray}{\small Tháng 3/2026}
+\end{itemize}
+
+\vspace{4pt}
+
+% =============================================
+% SOFT SKILLS & LANGUAGES
+% =============================================
+\section{Soft Skills \& Languages}
+
+\begin{tabularx}{\textwidth}{@{}lXlX@{}}
+  \textbf{\color{darkblue}Soft Skills} &
+  Teamwork, Problem Solving, Time Management, Self-learning &
+  \textbf{\color{darkblue}Languages} &
+  Tiếng Việt (bản ngữ), Tiếng Anh (đọc tài liệu kỹ thuật tốt) \\
+\end{tabularx}
+
+\end{document}
